@@ -134,7 +134,31 @@ def main():
     dump("subscription.json",
          f"仅非18+精简版（默认订阅），共 {len(clean)} 条。同步时间：{now}", clean)
 
-    log.append(f"合并后：{len(plugins)} 条；精简版：{len(clean)} 条；同步时间 {now}")
+    # 镜像版：manifest 换成 jsDelivr，供国内网络访问
+    HOST_MAP = {
+        "my-name-is-alan.github.io/idj-plugins": "my-name-is-alan/idj-plugins",
+        "sunjun0621.github.io/idj-plugins": "sunjun0621/idj-plugins",
+    }
+
+    def to_mirror(url):
+        for host, repo in HOST_MAP.items():
+            prefix = "https://" + host + "/"
+            if url.startswith(prefix):
+                return "https://cdn.jsdelivr.net/gh/" + repo + "@main/" + url[len(prefix):]
+        return url
+
+    def dump_mirror(name, desc, items):
+        obj = {"name": name, "description": desc, "plugins":
+               [dict(p, manifest=to_mirror(p["manifest"])) for p in items]}
+        with open(os.path.join(BASE, name), "w", encoding="utf-8") as f:
+            json.dump(obj, f, ensure_ascii=False, indent=2)
+
+    dump_mirror("subscription-mirror.json",
+                f"精简版镜像线路（jsDelivr），共 {len(clean)} 条。同步时间：{now}", clean)
+    dump_mirror("subscription-merged-mirror.json",
+                f"全量镜像线路（jsDelivr），共 {len(plugins)} 条。同步时间：{now}", plugins)
+
+    log.append(f"合并后：{len(plugins)} 条；精简版：{len(clean)} 条；镜像版已生成；同步时间 {now}")
     with open(os.path.join(BASE, "sync-log.md"), "w", encoding="utf-8") as f:
         f.write("# 同步日志\n\n" + "\n".join(f"- {x}" for x in log) + "\n")
     print("\n".join(log))
