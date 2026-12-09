@@ -1,6 +1,6 @@
 {
   "name": "subscription.json",
-  "description": "仅非18+精简版（默认订阅），共 19 条。同步时间：2026-12-09 09:16 UTC",
+  "description": "仅非18+精简版（默认订阅），共 19 条。同步时间：2026-12-09 09:23 UTC",
   "plugins": [
     {
       "id": "com.iduanju.comic.mangadex",
