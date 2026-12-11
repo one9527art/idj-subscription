@@ -1,6 +1,6 @@
 {
   "name": "subscription-merged.json",
-  "description": "官方源 + 第三方源按 ID 去重合并，共 286 条。同步时间：2026-12-10 15:11 UTC",
+  "description": "官方源 + 第三方源按 ID 去重合并，共 286 条。同步时间：2026-12-11 16:13 UTC",
   "plugins": [
     {
       "id": "com.iduanju.comic.mangadex",
@@ -662,7 +662,7 @@
     {
       "id": "com.idj.911bl",
       "name": "911爆料",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "type": "video",
       "adult": true,
       "description": "911爆料：首页、今日大瓜、正文图文与多视频卡片、搜索和 HLS 播放。",
