@@ -1,6 +1,6 @@
 {
   "name": "subscription.json",
-  "description": "仅非18+精简版（默认订阅），共 20 条。同步时间：2026-12-11 16:13 UTC",
+  "description": "仅非18+精简版（默认订阅），共 22 条。同步时间：2026-12-12 15:29 UTC",
   "plugins": [
     {
       "id": "com.iduanju.comic.mangadex",
@@ -82,6 +82,24 @@
       "adult": false,
       "description": "短剧聚合站：首页、分类、搜索、详情、播放",
       "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/subvod.idjplugin"
+    },
+    {
+      "id": "com.pojiaai.duanjutv",
+      "name": "短剧TV",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "短剧聚合站：分类/搜索/详情/播放",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjutv.idjplugin"
+    },
+    {
+      "id": "com.pojiaai.duanjujui",
+      "name": "短剧剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "短剧聚合站：首页/分类/搜索/详情/播放",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjujui.idjplugin"
     },
     {
       "id": "com.iduanju.hongguo",
