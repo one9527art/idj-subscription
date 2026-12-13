@@ -1,6 +1,6 @@
 {
   "name": "subscription-merged.json",
-  "description": "官方源 + 第三方源按 ID 去重合并，共 288 条。同步时间：2026-12-12 15:29 UTC",
+  "description": "官方源 + 第三方源按 ID 去重合并，共 290 条。同步时间：2026-12-13 14:17 UTC",
   "plugins": [
     {
       "id": "com.iduanju.comic.mangadex",
@@ -104,7 +104,7 @@
     {
       "id": "com.iduanju.hongguo",
       "name": "红果短剧",
-      "version": "2.0.20",
+      "version": "2.0.21",
       "type": "shortdrama",
       "adult": false,
       "description": "红果免费短剧完整版：全维度榜单与筛选、搜索与联想、剧星榜与演员主页、多季切换、官方弹幕、扫码登录与云端同步",
@@ -163,6 +163,15 @@
       "adult": false,
       "description": "星空影院（www.ffv1.com）。分类与原 py 1:1：电视剧、电影、综艺、动漫。HTML 正则解析列表/详情/搜索，播放页现取 m3u8/mp4 直链。由内置 py 蜘蛛改写。",
       "manifest": "https://sunjun0621.github.io/idj-plugins/packages/com.idj.ext.ffv1.idjplugin"
+    },
+    {
+      "id": "com.iduanju.video.kanju",
+      "name": "看剧AI",
+      "version": "1.0.2",
+      "type": "video",
+      "adult": false,
+      "description": "kanju.ai 影视聚合源：推荐/分类/多维筛选/搜索/联想/详情/4K及官方多线路解析播放与分片弹幕。",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/kanju.idjplugin"
     },
     {
       "id": "com.idj.ext.duanjuhe",
@@ -491,7 +500,7 @@
     {
       "id": "com.iduanju.huangguo",
       "name": "黄果短剧（官方）",
-      "version": "1.1.4",
+      "version": "1.1.7",
       "type": "shortdrama",
       "adult": true,
       "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁",
@@ -2206,6 +2215,15 @@
       "adult": true,
       "description": "番号资源（fhapi9.com）。31 个分类（接口 class 实时返回 32 个，经原 py 旗标过滤排除 id 14，兜底分类同 py），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8 直链（主清单在 play 内预解析到子清单）。由内置 py 蜘蛛改写。",
       "manifest": "https://sunjun0621.github.io/idj-plugins/packages/com.idj.ext.fanhaozy.idjplugin"
+    },
+    {
+      "id": "com.iduanju.video.kanju.adult",
+      "name": "看剧AI · 午夜剧场",
+      "version": "1.0.3",
+      "type": "video",
+      "adult": true,
+      "description": "kanju.ai 午夜剧场（伦理区）：动态片单、伦理影片多维筛选（地区/年份/排序/动漫分类）、搜索与历史片单。",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/kanju-adult.idjplugin"
     },
     {
       "id": "com.idj.ext.kankux",
