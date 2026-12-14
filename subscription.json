@@ -1,6 +1,6 @@
 {
   "name": "subscription.json",
-  "description": "仅非18+精简版（默认订阅），共 23 条。同步时间：2026-12-13 14:17 UTC",
+  "description": "仅非18+精简版（默认订阅），共 23 条。同步时间：2026-12-14 15:26 UTC",
   "plugins": [
     {
       "id": "com.iduanju.comic.mangadex",
@@ -104,7 +104,7 @@
     {
       "id": "com.iduanju.hongguo",
       "name": "红果短剧",
-      "version": "2.0.21",
+      "version": "2.0.23",
       "type": "shortdrama",
       "adult": false,
       "description": "红果免费短剧完整版：全维度榜单与筛选、搜索与联想、剧星榜与演员主页、多季切换、官方弹幕、扫码登录与云端同步",
