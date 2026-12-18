@@ -1,6 +1,6 @@
 {
   "name": "subscription-merged.json",
-  "description": "官方源 + 第三方源按 ID 去重合并，共 290 条。同步时间：2026-12-17 06:59 UTC",
+  "description": "官方源 + 第三方源按 ID 去重合并，共 290 条。同步时间：2026-12-18 06:23 UTC",
   "plugins": [
     {
       "id": "com.iduanju.comic.mangadex",
