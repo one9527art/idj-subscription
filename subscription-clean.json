@@ -1,6 +1,6 @@
 {
   "name": "subscription-clean.json",
-  "description": "仅非18+精简版，共 23 条。同步时间：2026-12-18 06:23 UTC",
+  "description": "仅非18+精简版，共 23 条。同步时间：2026-12-19 06:00 UTC",
   "plugins": [
     {
       "id": "com.iduanju.comic.mangadex",
